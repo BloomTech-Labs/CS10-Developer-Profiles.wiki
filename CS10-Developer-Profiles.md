@@ -1,5 +1,3 @@
-# CS10-Developer-Profiles
-
 # Description
 
 A place where employers meet talented developers.
