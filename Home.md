@@ -1,5 +1,9 @@
 # CS10-Developer-Profiles
 
+# Description
+
+A place where employers meet talented developers.
+
 ## Contributors
 
 The dream team behind this project:
