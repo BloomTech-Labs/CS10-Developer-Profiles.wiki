@@ -2,7 +2,7 @@
 
 Please contact us for any needed details.
 
-# Developer enviroment
+# Developer environment
 
 ### Requirements:
 
@@ -25,7 +25,7 @@ then change your working directory to the `frontend/lambda-in` root folder:
   $ cd frontend/lambda-in/
 ```
 
-than, install dependencies and run the APP:
+then, install dependencies and run the APP:
 
 ```
   $ yarn
@@ -87,6 +87,7 @@ lastly, go to the APP in your browser:
 [[https://github.com/Lambda-School-Labs/CS10-Developer-Profiles/blob/jesuarva-polish-the-code/frontend/Component%20structure%20and%20data%20flow/Component%20structure%20and%20data%20flow-1.png]]
 
 # Components structure and data flow
+
 [[https://github.com/Lambda-School-Labs/CS10-Developer-Profiles/blob/jesuarva-polish-the-code/frontend/Component%20structure%20and%20data%20flow/Component%20structure%20and%20data%20flow-2.png]]
 
 # Testing components
@@ -116,7 +117,7 @@ error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ```
 
-it is neccesary to install [`watchman`](https://facebook.github.io/watchman/docs/install.html)
+it is necessary to install [`watchman`](https://facebook.github.io/watchman/docs/install.html)
 
 run:
 
@@ -124,4 +125,3 @@ run:
 > $ brew install watchman
 
 in case you do not have `brew`, [install it](https://docs.brew.sh/Installation)
-
