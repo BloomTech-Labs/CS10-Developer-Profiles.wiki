@@ -1,8 +1,8 @@
-# Some nice Frontend docs are in progress.
+# Some nice Backend docs are in progress.
 
 Please contact us for any needed details missing here.
 
-# Developer enviroment
+# Developer environment
 
 ### Requirements:
 
@@ -136,13 +136,13 @@ Launches Jest in interactive watch mode.
 
 ### `yarn test-console-log`
 
-Launches Jest in interactive watch mode but prevents Jest from overwritting console logs.
+Launches Jest in interactive watch mode but prevents Jest from overwriting console logs.
 
 # Public and Private content
 
 ## Private content
 
-Is only accesible for registerd/logged-in clients.
+Is only accessible for registered/logged-in clients
 
 > The Auth workflow is done with JWT
 
