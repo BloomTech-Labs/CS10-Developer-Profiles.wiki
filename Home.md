@@ -28,7 +28,7 @@ The dream team behind this project:
 
 # Backend API
 
-> Detailed docs with installations and running instructions on [Backend.md](https://github.com/Lambda-School-Labs/CS10-Developer-Profiles/blob/master/backend/Backend.md)
+> Detailed docs with installations and running instructions on [Backend docs](https://github.com/Lambda-School-Labs/CS10-Developer-Profiles/wiki/Backend-docs)
 
 ### Location:
 
